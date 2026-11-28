@@ -5,13 +5,14 @@ import Arrow from "./components/Arrow";
 const projects = [
   {
     number: "01",
-    title: "Just Slots",
-    eyebrow: "Game engineering",
+    title: "Booking Application",
+    eyebrow: "Full-stack system",
     description:
-      "A browser slot game built around a real game loop—not a decorative demo. It handles reel animation, audio, game state, remote game-server results and tested core behavior.",
-    tech: ["TypeScript", "PixiJS", "RGS", "Vitest", "Howler"],
-    github: "https://github.com/njegosjerinic/just-slots-game",
-    type: "slot",
+      "A reservation system with authentication, user roles and server-side collision validation that prevents overlapping bookings and keeps availability trustworthy.",
+    tech: ["Laravel", "React", "MySQL", "REST"],
+    github: "https://github.com/njegosjerinic/mini-booking-app",
+    live: "https://mini-booking-app-oc8z.onrender.com/",
+    type: "booking",
   },
   {
     number: "02",
@@ -23,39 +24,9 @@ const projects = [
     github: "https://github.com/njegosjerinic/cookie-consent",
     type: "cookie",
   },
-  {
-    number: "03",
-    title: "Booking Application",
-    eyebrow: "Full-stack system",
-    description:
-      "A reservation system with authentication, user roles and server-side collision validation that prevents overlapping bookings and keeps availability trustworthy.",
-    tech: ["Laravel", "React", "MySQL", "REST"],
-    github: "https://github.com/njegosjerinic/mini-booking-app",
-    live: "https://mini-booking-app-oc8z.onrender.com/",
-    type: "booking",
-  },
 ];
 
 function ProjectArt({ type }) {
-  if (type === "slot")
-    return (
-      <div className="project-art relative grid min-h-80 place-items-center overflow-hidden bg-[#171717] text-[#f3efe4]">
-        <span className="absolute left-5 top-5 font-mono text-xs uppercase tracking-[0.2em] text-white/45">
-          RGS connected
-        </span>
-        <div className="relative flex gap-2 border-2 border-[#f3efe4] p-3 shadow-[9px_9px_0_#ed5b3a]">
-          {["7", "★", "7"].map((item, index) => (
-            <div
-              key={`${item}-${index}`}
-              className="grid h-24 w-20 place-items-center border border-white/25 bg-[#242424] font-serif text-4xl"
-            >
-              {item}
-            </div>
-          ))}
-        </div>
-        <span className="absolute bottom-5 right-5 h-3 w-3 rounded-full bg-[#ed5b3a] shadow-[0_0_0_7px_rgba(237,91,58,0.16)]" />
-      </div>
-    );
   if (type === "cookie")
     return (
       <div className="project-art relative flex min-h-80 items-center justify-center overflow-hidden bg-[#d9dfcf] p-8 text-[#171717]">
